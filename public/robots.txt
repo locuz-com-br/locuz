@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://locuz.com.br/sitemap.xml
