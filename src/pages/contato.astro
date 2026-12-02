@@ -1,5 +1,5 @@
 ---
-// /contato (Sprint 1 F4). Ships dark: noindex and linked from no CTA until F6.
+// /contato (Sprint 1 F4). Live since F6 (2026-11-11): indexed, linked from the site CTAs.
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Contato from '../components/sections/Contato.astro';
 import translations from '../data/translations.json';
@@ -7,6 +7,6 @@ import translations from '../data/translations.json';
 const meta = translations.contato.meta;
 ---
 
-<BaseLayout title={meta.title.pt} description={meta.description.pt} noindex={true}>
+<BaseLayout title={meta.title.pt} description={meta.description.pt}>
   <Contato />
 </BaseLayout>

@@ -1,5 +1,5 @@
 ---
-// /agendar (Sprint 1 F3). Ships dark: noindex and linked from no CTA until F6.
+// /agendar (Sprint 1 F3). Live since F6 (2026-11-11): indexed, linked from the site CTAs.
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Agendar from '../components/sections/Agendar.astro';
 import translations from '../data/translations.json';
@@ -7,6 +7,6 @@ import translations from '../data/translations.json';
 const meta = translations.agendar.meta;
 ---
 
-<BaseLayout title={meta.title.pt} description={meta.description.pt} noindex={true}>
+<BaseLayout title={meta.title.pt} description={meta.description.pt}>
   <Agendar />
 </BaseLayout>

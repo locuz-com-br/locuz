@@ -4,7 +4,7 @@ description: "Aviso de privacidade e coleta de dados da Locuz."
 ---
 # Política de Privacidade
 
-Última atualização: 26 de março de 2026.
+Última atualização: 11 de novembro de 2026.
 
 A Locuz leva a sua privacidade a sério. Esta Política de Privacidade descreve como recolhemos, usamos, partilhamos e protegemos as suas informações pessoais quando utiliza o nosso website e serviços.
 
@@ -16,24 +16,38 @@ Coletamos as seguintes informações fornecidas voluntariamente por você:
 *   Número de telefone/WhatsApp
 *   Nome da empresa e cargo (quando preenchidos nos formulários)
 *   Informações presentes nas mensagens enviadas através do nosso formulário de contato
+*   No briefing de projeto (`/contato`): tipo de projeto, porte da empresa, faixa de orçamento e prazo
+*   No agendamento (`/agendar`): o horário escolhido e, se você preencheu o briefing, as respostas dele
+
+Coletamos também, de forma automática:
+*   **Endereço IP, guardado só como hash.** Ao agendar, transformamos o seu IP num código irreversível (hash) para limitar tentativas por hora e impedir que alguém reserve vários horários de uma vez. Não guardamos o IP em si.
+*   **Verificação anti-robô (hCaptcha).** O formulário de briefing usa o hCaptcha, da Intuitive Machines, para bloquear envios automáticos. O hCaptcha pode coletar dados técnicos do seu navegador e dispositivo, conforme a [política de privacidade do hCaptcha](https://www.hcaptcha.com/privacy).
 
 ## 2. Como Usamos as Suas Informações
 
 Utilizamos os dados capturados estritamente para os seguintes propósitos:
-*   Prestar o serviço de consultoria agendado.
+*   Prestar o serviço de consultoria agendado, incluindo criar o evento e o link do Google Meet do bate-papo.
+*   Avisar a nossa equipe por WhatsApp quando um bate-papo é agendado ou um briefing é enviado.
+*   Proteger os formulários contra abuso e envios automáticos (hash do IP e hCaptcha).
 *   Responder às suas dúvidas e mensagens enviadas via formulário.
 *   Conhecer o seu modelo de negócio para enviar orçamentos e propostas comerciais alinhadas.
 *   Enviar atualizações e conteúdos relevantes, desde que tenha consentido explicitamente para tal.
 
 ## 3. Partilha de Dados
 
-Não vendemos, alugamos ou trocamos as suas informações pessoais com terceiros sob nenhuma circunstância. Suas informações são compartilhadas apenas internamente e com os prestadores de serviço terceirizados indispensáveis para ferramentas de CRM e infraestrutura, que também estão sob estritas cláusulas de confidencialidade acordadas.
+Não vendemos, alugamos ou trocamos as suas informações pessoais com terceiros sob nenhuma circunstância. Suas informações são compartilhadas apenas internamente e com os prestadores de serviço terceirizados indispensáveis para ferramentas de CRM e infraestrutura, que também estão sob estritas cláusulas de confidencialidade acordadas. Hoje são eles: Google (agenda e Google Meet), hCaptcha (verificação anti-robô), Cloudflare (entrega do site), Z-API (envio do aviso interno por WhatsApp à nossa equipe) e o nosso servidor de automação, onde os dados do agendamento e do briefing ficam armazenados.
 
 ## 4. Segurança
 
 Implementamos medidas técnicas e organizativas (como criptografia, certificados SSL e processos de controle restrito de acessos) para garantir que seus dados não sejam expostos, perdidos ou utilizados indevidamente.
 
-## 5. Seus Direitos (LGPD)
+## 5. Por Quanto Tempo Guardamos
+
+*   **Registro de tentativas de agendamento (com o hash do IP):** 90 dias.
+*   **Agendamentos e briefings:** até 2 anos após o último contato com você, para continuar a conversa comercial. Se você virar cliente, os dados passam a seguir o prazo do contrato e das obrigações legais.
+*   Você pode pedir a eliminação antes desses prazos a qualquer momento (veja a seção 6).
+
+## 6. Seus Direitos (LGPD)
 
 Você tem o direito de:
 *   Requerer acesso a todos os seus dados detidos pela Locuz.
@@ -41,6 +55,6 @@ Você tem o direito de:
 *   Exigir a eliminação permanente das suas informações de nossas bases (direito ao esquecimento).
 *   Revogar qualquer consentimento previamente concedido.
 
-## 6. Contato e Responsável
+## 7. Contato e Responsável
 
 Em caso de qualquer dúvida, pedido de correção ou remoção dos seus dados, você pode entrar em contato conosco pelo e-mail: **contato@locuz.com.br**. Responderemos no prazo máximo de 48 horas.
